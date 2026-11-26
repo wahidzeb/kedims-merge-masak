@@ -1,0 +1,42 @@
+{
+  "id": "/kedims-merge-masak/",
+  "name": "Kedim's Merge Masak",
+  "short_name": "Merge Masak",
+  "description": "Kedim's Merge Masak by Zaib: a free merge cooking game. Merge ingredients into festive dishes, serve happy guests at Kedim's open house for Hari Raya, Chinese New Year and Deepavali, and decorate the stall. No energy timer.",
+  "lang": "en",
+  "start_url": "/kedims-merge-masak/?source=pwa",
+  "scope": "/kedims-merge-masak/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#ff8a3d",
+  "background_color": "#ff8a3d",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "/kedims-merge-masak/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/kedims-merge-masak/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/kedims-merge-masak/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/kedims-merge-masak/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
